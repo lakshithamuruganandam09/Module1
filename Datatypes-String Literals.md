@@ -9,7 +9,10 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
+<img width="431" height="185" alt="image" src="https://github.com/user-attachments/assets/2a02c0a1-1264-430e-9026-16844e358c61" />
 
 ## Output
+<img width="557" height="407" alt="image" src="https://github.com/user-attachments/assets/f8647459-f9f2-4245-821a-ab50a30aef17" />
 
 ## Result
+Thus the python program is successfully executed
