@@ -13,7 +13,10 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## 💻 Program
 Add Code Here
+<img width="337" height="225" alt="image" src="https://github.com/user-attachments/assets/d8f82d08-3eba-40d5-a65f-52ea1153013d" />
 
 ## Output
+<img width="460" height="207" alt="image" src="https://github.com/user-attachments/assets/7261de09-9fc4-4948-b7b3-66aa831fca7b" />
 
 ## Result
+Thus the python program is successfuly executed
